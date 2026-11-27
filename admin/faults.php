@@ -279,15 +279,9 @@ $faults = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                                 <td>
                                     <?php if ($fault["status"] === "reported"): ?>
-
-                                        <a href="assign_fault.php">
-                                            Assign Technician
-                                        </a>
-
+                                        <a href="assign_fault.php?id=<?= $fault['id'] ?>">Assign Technician</a>
                                     <?php else: ?>
-
-                                        Not Available
-
+                                        <a href="fault_details.php?id=<?= $fault['id'] ?>">View Details</a>
                                     <?php endif; ?>
                                 </td>
 

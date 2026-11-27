@@ -206,7 +206,7 @@ $faults =
             <div class="card">
 
                 <h3>In_progress</h3>
-                <p class="number"><?= $status_counts["In_progress"] ?? 0 ?></p>
+                <p class="number"><?= $status_counts["in_progress"] ?? 0 ?></p>
 
             </div>
 
@@ -220,7 +220,7 @@ $faults =
             <div class="card">
 
                 <h3>Closed</h3>
-                <p class="number"><?= $status_counts["Closed"] ?? 0 ?></p>
+                <p class="number"><?= $status_counts["closed"] ?? 0 ?></p>
 
             </div>
 

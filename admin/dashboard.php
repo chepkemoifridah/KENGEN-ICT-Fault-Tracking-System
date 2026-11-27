@@ -194,7 +194,7 @@ if (!isset($_SESSION["user_id"]) || $_SESSION["role"] !== "admin") {
 
             </div>
 
-            <a href="/ict_fault_tracking_system/logout.php">
+            <a href="/logout.php">
                 Logout
             </a>
         </div>

@@ -1,0 +1,14 @@
+config/database.php
+.env
+DS_Store
+Thumbs.db
+
+config/test_connection.php
+images/~$*.docx
+
+config/database.php
+.env
+.DS_Store
+Thumbs.db
+config/test_connection.php
+images/~$*.docx

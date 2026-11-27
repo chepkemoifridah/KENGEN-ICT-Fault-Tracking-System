@@ -272,7 +272,7 @@ $unread_notifications = $notificationStmt->fetchColumn();
 
             </div>
 
-            <a href="/ict_fault_tracking_system/logout.php" class="logout">
+            <a href="/logout.php" class="logout">
                 Logout
             </a>
         </div>

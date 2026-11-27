@@ -204,7 +204,7 @@ if (!isset($_SESSION["user_id"]) || $_SESSION["role"] !== "staff") {
                 <p>You are logged in as a Staff User.</p>
             </div>
 
-            <a href="/ict_fault_tracking_system/logout.php">
+            <a href="/logout.php">
                 Logout
             </a>
         </div>
